@@ -18,10 +18,12 @@
   --font-sans: "Inter", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
 }
 
+html,
 body {
   font-family: var(--font-sans);
   background-color: var(--rcp-silver);
   color: var(--rcp-navy);
+  overflow-x: hidden;
 }
 
 button,

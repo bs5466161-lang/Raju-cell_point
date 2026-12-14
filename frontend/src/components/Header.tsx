@@ -70,15 +70,15 @@ export function Header() {
       {/* Mobile Drawer */}
       {menuOpen && (
         <div className="border-t border-slate-200 bg-white/95 px-4 py-4 backdrop-blur-md lg:hidden">
-          <div className="grid grid-cols-2 gap-2.5 text-sm font-medium text-slate-700">
-            <Link to="/" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.home}</Link>
-            <a href="/#about" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.about}</a>
-            <Link to="/products" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.products}</Link>
-            <Link to="/products?category=mobiles" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.mobiles}</Link>
-            <Link to="/products?category=air-conditioners" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.ac}</Link>
-            <Link to="/products?category=televisions" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.tv}</Link>
-            <Link to="/products?category=accessories" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.accessories}</Link>
-            <a href="/#contact" onClick={() => setMenuOpen(false)} className="py-1">{t.nav.contact}</a>
+          <div className="grid grid-cols-2 gap-3 text-sm font-semibold text-slate-700">
+            <Link to="/" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.home}</Link>
+            <Link to="/#about" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.about}</Link>
+            <Link to="/products" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.products}</Link>
+            <Link to="/products?category=mobiles" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.mobiles}</Link>
+            <Link to="/products?category=air-conditioners" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.ac}</Link>
+            <Link to="/products?category=televisions" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.tv}</Link>
+            <Link to="/products?category=accessories" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.accessories}</Link>
+            <Link to="/#contact" onClick={() => setMenuOpen(false)} className="rounded-xl px-3 py-2 hover:bg-slate-100">{t.nav.contact}</Link>
           </div>
         </div>
       )}
